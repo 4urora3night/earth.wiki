@@ -33,8 +33,16 @@ These can be in any order aswell.
 
 **Lists**
 
-- [pacman] -> install (Required)
-- [flatpak] -> install (Required)
+- [pacman] \
+  -> install (_package name_) 
+- [flatpak] \
+  -> install (_app ID only_)
+- [git] \
+  -> clone (_repository url_) \
+  -> location (_the path to folder to store the repo. Folders automatically created_)
+- [wget] \
+  -> file (_file url_) \
+  -> location (_the path to folder to store the downloads. Folders automatically created_)
 
 
 
