@@ -1,7 +1,6 @@
 Welcome to the Project Earth's wiki!
-
-# Earth
-- toml configuration
+**Index**
+- [Toml Configuration](url)
 
 # Toml Configuration
 Basic example
@@ -23,3 +22,24 @@ file = ['https://raw.githubusercontent.com/4urora3night/dotfiles/refs/heads/main
 # and specify which location to download to
 location = ['./cache/wget']
 ```
+**Tables**
+
+- [pacman]
+- [flatpak]
+- [git]
+- [wget]
+
+These can be in any order aswell.
+
+**Lists**
+
+- [pacman] -> install (Required)
+- [flatpak] -> install (Required)
+
+
+
+
+
+
+
+
